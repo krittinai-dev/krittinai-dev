@@ -27,9 +27,9 @@ I build business systems and integrations that solve real-world problems.
 
 ## 📫 Connect with me
 
-- LinkedIn: [[Your LinkedIn URL](https://www.linkedin.com/in/krittinai-kaeomaroeng-a2955b226/)]
+- LinkedIn: [[Link](https://www.linkedin.com/in/krittinai-kaeomaroeng-a2955b226/)]
 - Email: [krittii.k@gmail.com]
-- Upwork: [[Your Upwork URL](https://www.upwork.com/freelancers/~01a2ca28c7a8ee7943?mp_source=share)]
+- Upwork: [[Link](https://www.upwork.com/freelancers/~01a2ca28c7a8ee7943?mp_source=share)]
 
 ---
 
