@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi there 👋, I'm Krittinai!
 
-<!--
-**krittinai-dev/krittinai-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Full-Stack Developer
 
-Here are some ideas to get you started:
+I build business systems and integrations that solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔭 Currently working on pharmacy management & e-commerce systems
+
+🌱 5+ years of experience in full-stack development
+
+💬 Specialized in:
+- Frontend: Next.js, React, Vue, Angular, TypeScript
+- Backend: Node.js (NestJS, Express), PHP, C# ASP.NET
+- Database: PostgreSQL, MySQL, SQL Server
+- Integration: Shopee, Lazada, TikTok Shop, LINE Messaging API
+
+📍 Based in Bangkok, Thailand
+
+## 🛠️ Tech Stack
+
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/-TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+
+## 📫 Connect with me
+
+- LinkedIn: [Your LinkedIn URL]
+- Email: [Your email]
+- Upwork: [Your Upwork URL]
+
+---
+
+⚡ Open for freelance projects and collaborations!
